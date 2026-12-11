@@ -1,6 +1,6 @@
 # Publie automatiquement une version de Lumina Élite à chaque envoi sur la branche « upload ».
 # La branche contient seulement : release/latest.json + release/LuminaElite.exe découpé en morceaux (part-*).
-name: Publier Lumina Élite
+name: Publier Lumina Odyssée
 on:
   push:
     branches: [upload]
@@ -29,7 +29,7 @@ jobs:
             gh release upload "v$VER" LuminaElite.exe latest.json --clobber
             gh release edit "v$VER" --latest
           else
-            gh release create "v$VER" LuminaElite.exe latest.json --title "Lumina Élite $VER" --notes-file notes.txt --latest --target "$GITHUB_SHA"
+            gh release create "v$VER" LuminaElite.exe latest.json --title "Lumina Odyssée $VER" --notes-file notes.txt --latest --target "$GITHUB_SHA"
           fi
       - name: Effacer les anciennes versions (si demandé)
         if: hashFiles('release/purge') != ''
