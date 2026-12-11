@@ -3,11 +3,11 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/LuminaCreator/Lumina-Elite/releases/latest/download/LuminaElite.exe"><img src="https://img.shields.io/badge/T%C3%A9l%C3%A9charger-Lumina%20Odyss%C3%A9e-e0955a?style=for-the-badge&logo=windows&logoColor=1a1206&labelColor=e0955a&color=a85a2a" alt="Télécharger Lumina Odyssée"></a>
+  <a href="https://github.com/LuminaCreator/Lumina-Odyssee/releases/latest/download/LuminaOdyssee.exe"><img src="https://img.shields.io/badge/T%C3%A9l%C3%A9charger-Lumina%20Odyss%C3%A9e-e0955a?style=for-the-badge&logo=windows&logoColor=1a1206&labelColor=e0955a&color=a85a2a" alt="Télécharger Lumina Odyssée"></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/LuminaCreator/Lumina-Elite/releases/latest"><img src="https://img.shields.io/github/v/release/LuminaCreator/Lumina-Elite?label=version&style=flat-square&color=a85a2a" alt="Dernière version"></a>
+  <a href="https://github.com/LuminaCreator/Lumina-Odyssee/releases/latest"><img src="https://img.shields.io/github/v/release/LuminaCreator/Lumina-Odyssee?label=version&style=flat-square&color=a85a2a" alt="Dernière version"></a>
   <img src="https://img.shields.io/badge/Windows-10%20%7C%2011%20(64%20bits)-2a2140?style=flat-square" alt="Windows 10 et 11">
   <img src="https://img.shields.io/badge/prix-gratuit-2a2140?style=flat-square" alt="Gratuit">
   <img src="https://img.shields.io/badge/langue-fran%C3%A7ais-2a2140?style=flat-square" alt="En français">
@@ -121,7 +121,7 @@ Lumina Odyssée réunit tout ce qu'il faut pour **créer, monter et sublimer tes
 
 ## 📥 Installation
 
-1. **Télécharge** [Lumina Odyssée](https://github.com/LuminaCreator/Lumina-Elite/releases/latest/download/LuminaElite.exe) (fichier LuminaElite.exe, environ 300 Mo).
+1. **Télécharge** [Lumina Odyssée](https://github.com/LuminaCreator/Lumina-Odyssee/releases/latest/download/LuminaOdyssee.exe) (fichier LuminaOdyssee.exe, environ 300 Mo).
 2. **Ouvre-le.** Windows peut afficher « Windows a protégé votre ordinateur » : c'est normal pour un logiciel indépendant. Clique sur **Informations complémentaires**, puis sur **Exécuter quand même**.
 3. **Choisis tes logiciels** et installe-les. Ils apparaissent dans le menu Démarrer et dans un dossier « Lumina » sur le Bureau.
 
@@ -135,7 +135,7 @@ Odyssée vérifie au démarrage si une nouvelle version existe et te propose de 
 
 Tu as encore **Lumina Élite** ? La mise à jour te fait passer directement à Odyssée, en gardant tes logiciels, tes réglages et tes projets.
 
-Ce qui change à chaque version est détaillé dans les [Releases](https://github.com/LuminaCreator/Lumina-Elite/releases).
+Ce qui change à chaque version est détaillé dans les [Releases](https://github.com/LuminaCreator/Lumina-Odyssee/releases).
 
 ## 💻 Configuration conseillée
 
@@ -183,7 +183,7 @@ Dans tous les cas, tes projets, photos, vidéos et documents sont conservés.
 
 ## 💬 Tes idées et tes retours
 
-Dis-moi ce que tu aimerais voir dans les logiciels, ou signale-moi un bug : j'interviens régulièrement. Le plus simple est d'ouvrir un message dans l'onglet [Issues](https://github.com/LuminaCreator/Lumina-Elite/issues) (un compte GitHub gratuit est nécessaire).
+Dis-moi ce que tu aimerais voir dans les logiciels, ou signale-moi un bug : j'interviens régulièrement. Le plus simple est d'ouvrir un message dans l'onglet [Issues](https://github.com/LuminaCreator/Lumina-Odyssee/issues) (un compte GitHub gratuit est nécessaire).
 
 ---
 
